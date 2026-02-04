@@ -1,0 +1,29 @@
+<!-- hello-world.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="hello-world.css" />
+  <script src="hello-world.js" defer></script>
+  <title>Hello World</title>
+</head>
+
+<body>
+  <div id="main-box">
+    <div class="title-wrapper">
+      <h1 id="title" contenteditable="true" spellcheck="false">Hello World</h1>
+      <img src="edit-icon.png" class="edit-icon" alt="edit">
+    </div>
+  </div>
+
+  <div id="floating-texts"></div>
+
+  <div id="modal" class="hidden" aria-hidden="true">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      <div id="modal-text"></div>
+    </div>
+  </div>
+</body>
+</html>
